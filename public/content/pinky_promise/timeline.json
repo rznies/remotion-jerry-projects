@@ -1,0 +1,114 @@
+{
+    "shortTitle": "Pinky Promise",
+    "elements": [
+        {
+            "imageUrl": "og_image",
+            "startMs": 0,
+            "endMs": 13000,
+            "animations": [
+                {
+                    "type": "scale",
+                    "from": 1,
+                    "to": 1.15,
+                    "startMs": 0,
+                    "endMs": 13000
+                }
+            ]
+        },
+        {
+            "imageUrl": "logo",
+            "startMs": 12000,
+            "endMs": 19000,
+            "animations": [
+                {
+                    "type": "scale",
+                    "from": 1,
+                    "to": 1.15,
+                    "startMs": 12000,
+                    "endMs": 19000
+                }
+            ]
+        },
+        {
+            "imageUrl": "og_image",
+            "startMs": 18000,
+            "endMs": 26000,
+            "animations": [
+                {
+                    "type": "scale",
+                    "from": 1.1,
+                    "to": 1,
+                    "startMs": 18000,
+                    "endMs": 26000
+                }
+            ]
+        },
+        {
+            "imageUrl": "logo",
+            "startMs": 25000,
+            "endMs": 33000,
+            "animations": [
+                {
+                    "type": "scale",
+                    "from": 1,
+                    "to": 1.2,
+                    "startMs": 25000,
+                    "endMs": 33000
+                }
+            ]
+        },
+        {
+            "imageUrl": "logo",
+            "startMs": 32000,
+            "endMs": 38000,
+            "animations": [
+                {
+                    "type": "scale",
+                    "from": 1,
+                    "to": 1.05,
+                    "startMs": 32000,
+                    "endMs": 38000
+                }
+            ]
+        }
+    ],
+    "text": [
+        {
+            "text": "Health questions can be scary.",
+            "startMs": 500,
+            "endMs": 4000,
+            "position": "bottom"
+        },
+        {
+            "text": "Searching for answers online? Even scarier.",
+            "startMs": 4500,
+            "endMs": 11500,
+            "position": "bottom"
+        },
+        {
+            "text": "Introducing Pinky Promise. Judgment-free, affordable care.",
+            "startMs": 12000,
+            "endMs": 18500,
+            "position": "bottom"
+        },
+        {
+            "text": "Consult with expert gynecologists instantly.",
+            "startMs": 19000,
+            "endMs": 25500,
+            "position": "bottom"
+        },
+        {
+            "text": "No waiting, no judgment. Just the care you deserve.",
+            "startMs": 26000,
+            "endMs": 32500,
+            "position": "bottom"
+        },
+        {
+            "text": "Pinky Promise. Your health, our promise.",
+            "startMs": 33000,
+            "endMs": 37000,
+            "position": "bottom"
+        }
+    ],
+    "audio": []
+}

@@ -17,11 +17,11 @@ const { fontFamily } = loadFont();
 export const AIVideo: React.FC<z.infer<typeof aiVideoSchema>> = ({
   timeline,
 }) => {
-  if (!timeline) {
-    throw new Error("Expected timeline to be fetched");
-  }
-
   const { id } = useVideoConfig();
+
+  if (!timeline) {
+    return <AbsoluteFill style={{ backgroundColor: "white" }} />;
+  }
 
   return (
     <AbsoluteFill style={{ backgroundColor: "white" }}>
